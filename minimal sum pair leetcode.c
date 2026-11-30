@@ -51,7 +51,6 @@ void findSum(struct Node **head)
 {
     struct Node *temp = *head;
     struct Node *val = NULL;
-
     int sum = 99999;
 
     if (temp == NULL || temp->next == NULL)
@@ -59,7 +58,6 @@ void findSum(struct Node **head)
         printf("Not enough nodes\n");
         return;
     }
-
     while (temp->next != NULL)
     {
         if (temp->data + temp->next->data < sum)
@@ -108,18 +106,9 @@ void findSum(struct Node **head)
 int main()
 {
     struct Node *head = NULL;
-
     int n, data, i;
-
     printf("Enter number of nodes: ");
     scanf("%d", &n);
-
-    if (n < 2)
-    {
-        printf("At least 2 nodes are required\n");
-        return 0;
-    }
-
     printf("Enter the data of nodes:\n");
 
     for (i = 0; i < n; i++)
